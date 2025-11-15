@@ -1,0 +1,66 @@
+.sidebar {
+  width: 220px;
+  background-color: #0f172a; /* navy */
+  color: white;
+  height: 100vh;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+}
+
+/* Sidebar title */
+.sidebar-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* List styling */
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* List items */
+.sidebar li {
+  margin: 15px 0;
+}
+
+/* Links */
+.sidebar a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 16px;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect with smooth background transition */
+.sidebar a:hover {
+  color: #0f172a;
+  background-color: #38bdf8; /* sky blue highlight */
+  padding-left: 16px;
+}
+
+/* Active link indicator */
+.sidebar a.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background-color: #38bdf8;
+  border-radius: 2px;
+}

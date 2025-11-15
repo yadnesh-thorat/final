@@ -1,0 +1,54 @@
+.navbar {
+  background-color: #1e293b; /* dark blue/gray */
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-bottom: 2px solid #0f172a;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle shadow */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar title */
+.navbar-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f1f5f9;
+}
+
+/* Navbar links */
+.navbar a {
+  text-decoration: none;
+  color: #f1f5f9;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for links */
+.navbar a:hover {
+  color: #38bdf8; /* sky blue highlight */
+  transform: translateY(-2px);
+}
+
+/* Optional: Navbar button styling */
+.navbar button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navbar button:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-2px);
+}

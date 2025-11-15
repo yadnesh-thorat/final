@@ -1,0 +1,48 @@
+.data-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Table headers */
+.data-table th {
+  background-color: #1e293b;
+  color: white;
+  font-weight: 600;
+  padding: 12px 15px;
+  text-align: left;
+  letter-spacing: 0.5px;
+}
+
+/* Table cells */
+.data-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 12px 15px;
+  color: #334155;
+}
+
+/* Alternate row colors */
+.data-table tr:nth-child(even) td {
+  background-color: #f1f5f9;
+}
+
+/* Hover effect */
+.data-table tr:hover td {
+  background-color: #e0f2fe;
+  transition: background-color 0.3s ease;
+}
+
+/* Optional: Rounded corners for top-left and top-right headers */
+.data-table th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.data-table th:last-child {
+  border-top-right-radius: 8px;
+}
